@@ -41,5 +41,5 @@ cd WebBooks
 
 1. Запустите базу данных:
    ```bash
-   docker-compose up -d ```
+   docker-compose up -d
    ```
