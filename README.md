@@ -33,3 +33,11 @@
 ```bash
 git clone https://github.com/Antoha2024/WebBooks.git
 cd WebBooks
+
+#### 2. MongoDB для хранения текстов книг (опционально)
+
+Проект может использовать MongoDB как хранилище текстов книг с полнотекстовым поиском.
+
+1. Запустите базу данных:
+   ```bash
+   docker-compose up -d
