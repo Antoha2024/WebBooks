@@ -26,6 +26,7 @@
 - Python 3.8 или выше
 - pip (менеджер пакетов Python)
 - Git (для клонирования репозитория)
+- Docker и Docker Compose (для работы с MongoDB)
 
 ### 📥 Установка и запуск
 
@@ -33,11 +34,12 @@
 ```bash
 git clone https://github.com/Antoha2024/WebBooks.git
 cd WebBooks
-
+```
 #### 2. MongoDB для хранения текстов книг (опционально)
 
 Проект может использовать MongoDB как хранилище текстов книг с полнотекстовым поиском.
 
 1. Запустите базу данных:
    ```bash
-   docker-compose up -d
+   docker-compose up -d ```
+   ```
